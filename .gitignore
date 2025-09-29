@@ -1,0 +1,120 @@
+########################
+# Visual Studio / .NET #
+########################
+
+# VS workspace/cache
+.vs/
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+out/
+[Ll]og/
+[Bb]uild/
+[Tt]emp/
+
+# Common config/state files (per user)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+
+# Architectures / configurations
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Dd]ebug*/
+[Rr]elease*/
+[Rr]eleases*/
+
+# Test artifacts
+[Tt]est[Rr]esult*/
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+packages/
+!packages/build/
+!packages/repositories.config
+*.nupkg
+*.snupkg
+project.lock.json
+artifacts/
+
+# Publish profiles (user-scoped)
+[Pp]roperties/PublishProfiles/*.pubxml.user
+
+# MSBuild logs
+*.binlog
+
+# Entity Framework
+_migrations/
+*.mdf
+*.ldf
+
+# Local databases / data
+*.db
+*.sqlite
+*.sqlite3
+
+# IIS / web
+[Ii][Ii][Ss]Express/
+*.vspscc
+*.vssscc
+
+# Resharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+.gradle/
+
+# Visual Studio Code (keep if you don't want workspace settings tracked)
+.vscode/
+
+# StyleCop
+StyleCopReport.xml
+
+# NCrunch
+*.ncrunch*
+_NCrunch_*
+.*crunch*.local.xml
+
+# Azure local tools
+.localsettings.json
+
+########################
+# Frontend (optional)  #
+########################
+node_modules/
+bower_components/
+dist/
+build/
+*.map
+
+########################
+# OS junk              #
+########################
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+########################
+# Secrets / Certs      #
+########################
+*.pfx
+*.p12
+*.pem
+*.key
+
